@@ -1,0 +1,10 @@
+---
+author: 'step-security'
+branding:
+  color: purple
+  icon: check
+description: "Validate CITATION.cff files, and convert to other citation formats."
+name: cffconvert
+runs:
+  image: Dockerfile
+  using: docker
