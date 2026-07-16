@@ -6,5 +6,5 @@ branding:
 description: "Validate CITATION.cff files, and convert to other citation formats."
 name: cffconvert
 runs:
-  image: Dockerfile
+  image: 'docker://ghcr.io/step-security/cffconvert-github-action:v2.0.0@sha256:9f94bd6835d95153df910a61f55be9d306a516ad279e3d3e7b304dea6a4d8368' # v2.0.0
   using: docker
