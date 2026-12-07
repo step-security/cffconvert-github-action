@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "citation-file-format/cffconvert-github-action",
+    "synced_tag": "2.0.0",
+    "synced_commit": "4cf11baa70a673bfdf9dad0acc7ee33b3f4b6084",
+    "archived": false
+  }
+}
